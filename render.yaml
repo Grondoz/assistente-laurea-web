@@ -1,0 +1,13 @@
+# Configurazione per pubblicare il sito su Render (https://render.com)
+services:
+  - type: web
+    name: assistente-laurea
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      # Render chiede il valore al primo avvio: incolla la chiave Gemini
+      - key: GEMINI_API_KEY
+        sync: false

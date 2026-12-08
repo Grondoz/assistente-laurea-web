@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assistente laurea - Ingegneria Gestionale</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <button id="btn-domande" class="btn mobile-only" aria-expanded="false">Domande</button>
+      <div class="titolo">
+        <h1>Assistente laurea</h1>
+        <span>Ingegneria Gestionale triennale, DISTI - Università di Parma</span>
+      </div>
+      <button id="btn-nuova" class="btn">Nuova chat</button>
+    </header>
+
+    <div class="layout">
+      <aside id="pannello" class="pannello">
+        <div class="pannello-top">
+          <input id="cerca" type="search" placeholder="Cerca una domanda" autocomplete="off" />
+          <select id="filtro-categoria" aria-label="Categoria"></select>
+          <small id="conteggio"></small>
+        </div>
+        <div id="lista-domande" class="lista-domande"></div>
+      </aside>
+      <div id="overlay" class="overlay" hidden></div>
+
+      <main class="chat">
+        <div id="messaggi" class="messaggi"></div>
+        <form id="form" class="form">
+          <textarea id="input" rows="1" placeholder="Scrivi la tua domanda"></textarea>
+          <button type="button" id="btn-stop" class="btn" hidden>Stop</button>
+          <button type="submit" id="btn-invia" class="btn btn-primario">Invia</button>
+        </form>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
