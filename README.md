@@ -3,7 +3,7 @@
 Sito per il chatbot che aiuta gli studenti della triennale di Ingegneria Gestionale (UniPR)
 con l'iscrizione alla seduta di laurea.
 
-Il programma dell'assistente è scritto in Python mentre l'interfaccia web è scritta in Typescript (Javascript con tipizzazione statica)
+Il programma dell'assistente è scritto in Python mentre l'interfaccia web è scritta in Typescript.
 
 # Struttura
 
