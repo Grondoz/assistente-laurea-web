@@ -4,6 +4,7 @@ Sito per il chatbot che aiuta gli studenti della triennale di Ingegneria Gestion
 con l'iscrizione alla seduta di laurea.
 
 Il programma dell'assistente è scritto in Python mentre l'interfaccia web è scritta in Typescript.
+Per utilizzare una demo online: https://assistente-laurea.onrender.com
 
 # Struttura
 
